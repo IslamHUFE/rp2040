@@ -1,0 +1,50 @@
+{
+ "U": 5.0,
+ "engine": "sparta",
+ "method": "steady, LVEL turbulence",
+ "unsteady": null,
+ "steady_attempt": null,
+ "laminar_attempt": null,
+ "turbulence": {
+  "model": "LVEL",
+  "delta_m": 0.00045478413782802044,
+  "nut_over_nu_max": 517.8761353999056,
+  "nut_over_nu_p50": 1.244965387371539,
+  "nut_over_nu_p90": 31.883645396580764
+ },
+ "seconds": 51.4,
+ "nodes": 108038,
+ "tets": 522550,
+ "tiles": 517,
+ "mass_out_in": 1.0000251492809877,
+ "max_speed": 6.05669788985076,
+ "iterations": 10,
+ "last_change": 0.008403130493407409,
+ "last_changes": [
+  0.01647996350941744,
+  0.012068954600907079,
+  0.010103940930356454,
+  0.008403130493407409,
+  0.008012481494374536
+ ],
+ "tol": 0.01,
+ "converged": true,
+ "settled": "converged",
+ "average_change": null,
+ "solver": "sparta",
+ "backend": "gpu",
+ "gmres_its": [
+  7,
+  10,
+  10,
+  11,
+  12,
+  24,
+  7,
+  20,
+  16,
+  8,
+  53
+ ],
+ "peak_bytes": 1706893312
+}

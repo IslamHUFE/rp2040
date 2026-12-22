@@ -1,0 +1,31 @@
+Project: /home/islam-tarek-moawad/Documents/learn/PCB/RS/RS/thermal_sim
+Case: /home/islam-tarek-moawad/Documents/learn/PCB/RS/RS/thermal_sim/baseline
+
+Metadata:
+{
+  "key": "59d2614bb977",
+  "flow_dir": "baseline/flow",
+  "T_in_C": 25.0
+}
+
+Air mesh: /home/islam-tarek-moawad/Documents/learn/PCB/RS/RS/thermal_sim/air/59d2614bb977/mesh.npz
+Flow directory: /home/islam-tarek-moawad/Documents/learn/PCB/RS/RS/thermal_sim/baseline/flow
+
+Mesh arrays: ['X', 'bulk', 'body', 'bnd', 'bnd_id', 'parents', 'bulk_t', 'bnd_t', 'names']
+
+Validating data...
+Nodes: 185056
+Tetrahedra: 921333
+Temperature: 24.99967 to 123.87506 °C
+Velocity max: 0.114764966 m/s
+
+Exporting: /home/islam-tarek-moawad/Documents/learn/PCB/RS/RS/thermal_sim/baseline/air_flow.vtu
+
+====================================
+EXPORT COMPLETED SUCCESSFULLY
+====================================
+Output: /home/islam-tarek-moawad/Documents/learn/PCB/RS/RS/thermal_sim/baseline/air_flow.vtu
+File size: 60.27 MB
+Points: 185056
+Cells: 921333
+====================================

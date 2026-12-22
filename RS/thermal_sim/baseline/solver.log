@@ -1,0 +1,8 @@
+220686 nodes, 1052361 tets, 186144 boundary faces, 0 fixed nodes, 2953160 nonzeros; solver sparta
+  radiation Newton 1: max change 1.701e+02 K
+  radiation Newton 2: max change 1.805e+01 K
+  radiation Newton 3: max change 4.142e-01 K
+  radiation Newton 4: max change 2.102e-04 K
+  radiation Newton 5: max change 5.347e-08 K
+  SPARTA backend: cpu
+  solver sparta, nodes 220686, tets 1052361, nnz 2953160, read_s 0.0437, assemble_s 2.25, solve_s 12.5, Tmax_C 177, fixed_load_W 0, backend cpu, analyze_s 1.07, write_s 1.6

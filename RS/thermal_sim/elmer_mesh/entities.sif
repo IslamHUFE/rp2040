@@ -1,0 +1,126 @@
+!------ Skeleton for body section -----
+Body 1
+  Name = cu_B_Cu
+End
+
+Body 2
+  Name = cu_F_Cu
+End
+
+Body 3
+  Name = src_U1_die_attach
+End
+
+Body 4
+  Name = src_U1_die
+End
+
+Body 5
+  Name = att_U1
+End
+
+Body 6
+  Name = src_U4_s1
+End
+
+Body 7
+  Name = src_U4_die_attach
+End
+
+Body 8
+  Name = src_U4_die
+End
+
+Body 9
+  Name = att_U4
+End
+
+Body 10
+  Name = diel_dielectric_3
+End
+
+Body 11
+  Name = cu_In2_Cu
+End
+
+Body 12
+  Name = via_3
+End
+
+Body 13
+  Name = via_pth_3
+End
+
+Body 14
+  Name = via_4
+End
+
+Body 15
+  Name = via_2
+End
+
+Body 16
+  Name = via_pth_1
+End
+
+Body 17
+  Name = via_pth_2
+End
+
+Body 18
+  Name = via_1
+End
+
+Body 19
+  Name = diel_dielectric_2
+End
+
+Body 20
+  Name = cu_In1_Cu
+End
+
+Body 21
+  Name = diel_dielectric_1
+End
+
+Body 22
+  Name = src_U1_s1
+End
+
+!------ Skeleton for boundary section -----
+Boundary Condition 1
+  Name = bottom_bare
+End
+
+Boundary Condition 2
+  Name = bottom_cu
+End
+
+Boundary Condition 3
+  Name = edges
+End
+
+Boundary Condition 4
+  Name = src_U1_sides
+End
+
+Boundary Condition 5
+  Name = src_U1_top
+End
+
+Boundary Condition 6
+  Name = src_U4_sides
+End
+
+Boundary Condition 7
+  Name = src_U4_top
+End
+
+Boundary Condition 8
+  Name = top_bare
+End
+
+Boundary Condition 9
+  Name = top_cu
+End
+

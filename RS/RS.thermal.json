@@ -1,0 +1,974 @@
+{
+  "version": 1,
+  "board": "RS.kicad_pcb",
+  "output_dir": "thermal_sim",
+  "case": "baseline",
+  "materials": {
+    "copper_k": 398,
+    "dielectric_k": {
+      "dielectric 1": 0.3,
+      "dielectric 2": 0.3,
+      "dielectric 3": 0.3
+    },
+    "via_plating": 0.025,
+    "via_fill_k": 0,
+    "pth_fill_k": 58,
+    "finish": "osp",
+    "mask_k": 0.25,
+    "via_model": "2d"
+  },
+  "geometry": {
+    "copper_source": "kicad",
+    "nets": {
+      "mode": "all"
+    },
+    "include_tracks": true,
+    "include_zones": true,
+    "include_vias": true,
+    "custom_pads": true,
+    "region": null,
+    "solder_mask": "board",
+    "layer_thickness": {},
+    "via_mode": "blocks",
+    "orientation": "horizontal"
+  },
+  "body_outline": "fab",
+  "sources": [
+    {
+      "ref": "U4",
+      "power": 0.3,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 7,
+        "h": 7,
+        "cx": 0,
+        "cy": 0,
+        "t": 0.9,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      },
+      "body_model": {
+        "enabled": true,
+        "file": "",
+        "split": {
+          "1": [
+            "d2d1c7"
+          ],
+          "die": {}
+        },
+        "solids": [
+          {
+            "id": "s1",
+            "name": "solid 1",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 39.3367,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "die",
+            "name": "die (added)",
+            "rgb": [
+              70,
+              70,
+              90
+            ],
+            "volume_mm3": 2.205,
+            "role": "source",
+            "material": "Silicon",
+            "k": 149,
+            "power": 0.3
+          },
+          {
+            "id": "die_attach",
+            "name": "die attach (added)",
+            "rgb": [
+              200,
+              200,
+              205
+            ],
+            "volume_mm3": 0.2205,
+            "role": "conductor",
+            "material": "Silver epoxy",
+            "k": 11,
+            "power": 0
+          }
+        ],
+        "key": "/usr/share/kicad/3dmodels/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step|1793315049000000000|310984",
+        "path": "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step"
+      }
+    },
+    {
+      "ref": "U1",
+      "power": 0.35,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 7,
+        "h": 6.5,
+        "cx": 0,
+        "cy": 0,
+        "t": 1.7,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      },
+      "body_model": {
+        "enabled": true,
+        "file": "",
+        "split": {
+          "1": [
+            "d2d1c7"
+          ],
+          "die": {}
+        },
+        "solids": [
+          {
+            "id": "s1",
+            "name": "solid 1",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 35.4719,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "die",
+            "name": "die (added)",
+            "rgb": [
+              70,
+              70,
+              90
+            ],
+            "volume_mm3": 2.0475,
+            "role": "source",
+            "material": "Silicon",
+            "k": 149,
+            "power": 0.35
+          },
+          {
+            "id": "die_attach",
+            "name": "die attach (added)",
+            "rgb": [
+              200,
+              200,
+              205
+            ],
+            "volume_mm3": 0.2047,
+            "role": "conductor",
+            "material": "Silver epoxy",
+            "k": 11,
+            "power": 0
+          }
+        ],
+        "key": "/usr/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-223.step|1793315051000000000|65065",
+        "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-223.step"
+      }
+    },
+    {
+      "ref": "J2",
+      "power": 0.001,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 8.94,
+        "h": 7.78,
+        "cx": 0,
+        "cy": -0.215,
+        "t": 3.31,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      },
+      "body_model": {
+        "enabled": true,
+        "file": "",
+        "split": {},
+        "solids": [
+          {
+            "id": "s1",
+            "name": "solid 1",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.06,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s2",
+            "name": "solid 2",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.06,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s3",
+            "name": "solid 3",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0475,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s4",
+            "name": "solid 4",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0475,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s5",
+            "name": "solid 5",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.06,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s6",
+            "name": "solid 6",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.06,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s7",
+            "name": "solid 7",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0475,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s8",
+            "name": "solid 8",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0475,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s9",
+            "name": "solid 9",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 39.3808,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s10",
+            "name": "solid 10",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s11",
+            "name": "solid 11",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s12",
+            "name": "solid 12",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s13",
+            "name": "solid 13",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s14",
+            "name": "solid 14",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s15",
+            "name": "solid 15",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s16",
+            "name": "solid 16",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s17",
+            "name": "solid 17",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s18",
+            "name": "solid 18",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 19.9712,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s19",
+            "name": "solid 19",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.06,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s20",
+            "name": "solid 20",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.06,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s21",
+            "name": "solid 21",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0475,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s22",
+            "name": "solid 22",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0475,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s23",
+            "name": "solid 23",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.06,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s24",
+            "name": "solid 24",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.06,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s25",
+            "name": "solid 25",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0475,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s26",
+            "name": "solid 26",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0475,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s27",
+            "name": "solid 27",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 39.3808,
+            "role": "source",
+            "material": "IC package body (effective)",
+            "k": 20,
+            "power": 0.001
+          },
+          {
+            "id": "s28",
+            "name": "solid 28",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s29",
+            "name": "solid 29",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s30",
+            "name": "solid 30",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s31",
+            "name": "solid 31",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s32",
+            "name": "solid 32",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s33",
+            "name": "solid 33",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s34",
+            "name": "solid 34",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s35",
+            "name": "solid 35",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 0.0186,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s36",
+            "name": "solid 36",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 19.9712,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          }
+        ],
+        "key": "/usr/share/kicad/3dmodels/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step|1793315048000000000|1059856",
+        "path": "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
+      }
+    },
+    {
+      "ref": "U3",
+      "power": 0.15,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 7.8,
+        "h": 5.3,
+        "cx": 0,
+        "cy": 0,
+        "t": 2.16,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      },
+      "body_model": {
+        "enabled": true,
+        "file": "",
+        "split": {},
+        "solids": [
+          {
+            "id": "s1",
+            "name": "solid 1",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 55.4049,
+            "role": "source",
+            "material": "IC package body (effective)",
+            "k": 20,
+            "power": 0.15
+          }
+        ],
+        "key": "/usr/share/kicad/3dmodels/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step|1793315050000000000|112051",
+        "path": "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step"
+      }
+    },
+    {
+      "ref": "U2",
+      "power": 0.001,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 1,
+        "h": 2.48,
+        "cx": 0,
+        "cy": 0,
+        "t": 0.52,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      },
+      "body_model": {
+        "enabled": true,
+        "file": "",
+        "split": {
+          "die": {}
+        },
+        "solids": [
+          {
+            "id": "s1",
+            "name": "solid 1",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 1.1079,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "die",
+            "name": "die (added)",
+            "rgb": [
+              70,
+              70,
+              90
+            ],
+            "volume_mm3": 0.1116,
+            "role": "source",
+            "material": "Silicon",
+            "k": 149,
+            "power": 0.001
+          },
+          {
+            "id": "die_attach",
+            "name": "die attach (added)",
+            "rgb": [
+              200,
+              200,
+              205
+            ],
+            "volume_mm3": 0.0112,
+            "role": "conductor",
+            "material": "Silver epoxy",
+            "k": 11,
+            "power": 0
+          }
+        ],
+        "key": "/usr/share/kicad/3dmodels/Package_SON.3dshapes/USON-10_2.5x1.0mm_P0.5mm.step|1793315051000000000|112123",
+        "path": "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/USON-10_2.5x1.0mm_P0.5mm.step"
+      }
+    },
+    {
+      "ref": "Y1",
+      "power": 0.001,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 3.2004,
+        "h": 2.5008,
+        "cx": 0.0009,
+        "cy": 0.0009,
+        "t": 0.64,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      },
+      "body_model": {
+        "enabled": true,
+        "file": "",
+        "split": {
+          "die": {}
+        },
+        "solids": [
+          {
+            "id": "s1",
+            "name": "solid 1",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 4.4626,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "die",
+            "name": "die (added)",
+            "rgb": [
+              70,
+              70,
+              90
+            ],
+            "volume_mm3": 0.3602,
+            "role": "source",
+            "material": "Silicon",
+            "k": 149,
+            "power": 0.001
+          },
+          {
+            "id": "die_attach",
+            "name": "die attach (added)",
+            "rgb": [
+              200,
+              200,
+              205
+            ],
+            "volume_mm3": 0.036,
+            "role": "conductor",
+            "material": "Silver epoxy",
+            "k": 11,
+            "power": 0
+          }
+        ],
+        "key": "/usr/share/kicad/3dmodels/Crystal.3dshapes/Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm.step|1793315048000000000|44816",
+        "path": "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_Abracon_ABM8G-4Pin_3.2x2.5mm.step"
+      }
+    }
+  ],
+  "boundaries": [
+    {
+      "name": "Natural convection + radiation",
+      "type": "convection",
+      "h_mode": "natural",
+      "h": 10,
+      "emissivity": 0.9,
+      "surfaces": [
+        "top_cu",
+        "top_bare",
+        "bottom_cu",
+        "bottom_bare",
+        "edges",
+        "sources_top",
+        "sources_sides"
+      ]
+    }
+  ],
+  "ambient_C": 25,
+  "solver": {
+    "linear_tolerance": "auto",
+    "study": {
+      "type": "general",
+      "sweep": {
+        "param": "power:U1",
+        "values": [
+          1.5,
+          2.25,
+          3,
+          4.5,
+          6
+        ]
+      }
+    },
+    "adapt": {
+      "enabled": false,
+      "passes": 3
+    },
+    "engine": "own",
+    "sparta_backend": "cpu"
+  },
+  "mesh": {
+    "fine": 0.5,
+    "copper": 0.5,
+    "max": 2.1,
+    "copper_far": 0.53,
+    "grade_mm": [
+      3,
+      15
+    ],
+    "per_part": true,
+    "source": 0.5
+  },
+  "airflow": {
+    "enabled": true,
+    "method": "simulation",
+    "speed_m_s": 0,
+    "cfm": null,
+    "inlet": "+y",
+    "turbulence": "lvel",
+    "obstacles": {
+      "enabled": true,
+      "min_height_mm": 2,
+      "exclude": []
+    },
+    "buoyancy": true
+  },
+  "view_range": {
+    "baseline": {
+      "auto": true,
+      "lo": 24.293,
+      "hi": 63.042
+    }
+  }
+}
